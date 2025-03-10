@@ -1,2 +1,2 @@
 Welcome to the datavisualization_langgraph wiki!
-subpages/David.md
+[Go to Example Subpage](subpages/example.md)
